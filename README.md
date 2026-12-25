@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi all, I'm RichardDWilson935
 
-<!--
-**RichardDWilson935/RichardDWilson935** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer. Learning, building, repeating.
 
-Here are some ideas to get you started:
+**Tech I use:** `Zig` · `C++ & Python` · `Perl` · `JavaScript & Node.js` · `Lua` · `TypeScript & Node.js`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Enjoys piano and robotics
+- Will happily debate editor themes
+
+### Quick intro
+
+- 🔭 Currently building my dotfiles
+- 📍 Based in Austin, USA
+- 💬 Ask me about debugging
